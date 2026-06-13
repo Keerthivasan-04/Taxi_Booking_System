@@ -222,12 +222,9 @@ java TaxiBookingSystem
 
 
 
-# 👨‍💻 Author
+## 📄 License
 
-Developed as a Java mini-project for practicing:
-
-- OOP concepts
-- Collection framework
-- Real-world problem solving
+This project is developed for educational purposes.
 
 ---
+
